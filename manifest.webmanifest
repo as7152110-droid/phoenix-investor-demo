@@ -2,7 +2,7 @@
   "id": "./",
   "name": "Phoenix",
   "short_name": "Phoenix",
-  "description": "Читайте и публикуйте сообщения в Nostr.",
+  "description": "Phoenix — ленты авторов, публикации и ссылки.",
   "lang": "ru",
   "start_url": "./",
   "scope": "./",
