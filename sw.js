@@ -1,9 +1,9 @@
 const prefix = "phoenix-shell:" + self.registration.scope + ":";
-const name = prefix + "df8e76427af817fc";
+const name = prefix + "8bb68d7a8f2f496b";
 const fromScope = (file) => new URL(file, self.registration.scope).href;
 const index = fromScope("./index.html");
-const pages = [self.registration.scope, index, ...["demo.html","share.html"].map(fromScope)];
-const assets = ["./assets/Scanner-DyFicKhE.js","./assets/_commonjsHelpers-Cpj98o6Y.js","./assets/browser-DlzZMmFA.js","./assets/index-e4WZ584g.js","./assets/index-hu8XCyNJ.css","./demo.html","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./share.html"].map(fromScope);
+const pages = [self.registration.scope, index, ...["demo.html","share.html","phoenix.html"].map(fromScope)];
+const assets = ["./assets/Scanner-BtnAa17W.js","./assets/_commonjsHelpers-Cpj98o6Y.js","./assets/browser-DlzZMmFA.js","./assets/index-DL-SDulh.js","./assets/index-hu8XCyNJ.css","./demo.html","./icon-192.png","./icon-512.png","./index.html","./manifest.webmanifest","./phoenix.html","./share.html"].map(fromScope);
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(name).then((cache) => cache.addAll(assets)));
 });
